@@ -1,0 +1,42 @@
+testbed:
+  name: GNS3_Lab
+
+devices:
+  R1:
+    os: ios
+    type: router
+    connections:
+      cli:
+        protocol: ssh
+        ip: 192.168.172.11
+        port: 22
+    credentials:
+      default:
+        username: admin
+        password: "Admin@12345"
+
+  R2:
+    os: ios
+    type: router
+    connections:
+      cli:
+        protocol: ssh
+        ip: 192.168.172.12
+        port: 22
+    credentials:
+      default:
+        username: admin
+        password: "Admin@12345"
+
+  R3:
+    os: ios
+    type: router
+    connections:
+      cli:
+        protocol: ssh
+        ip: 192.168.172.13
+        port: 22
+    credentials:
+      default:
+        username: admin
+        password: "Admin@12345"
